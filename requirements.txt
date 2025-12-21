@@ -1,0 +1,61 @@
+# ---------------------------
+# LangChain (latest split packages)
+# ---------------------------
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Model integrations
+langchain-openai
+langchain-huggingface
+langchain-ollama
+langchain-groq
+langgraph
+
+# ---------------------------
+# Embeddings
+# ---------------------------
+sentence-transformers
+transformers
+torch
+
+# ---------------------------
+# Vector Databases
+# ---------------------------
+faiss-cpu
+chromadb
+
+# ---------------------------
+# Document Loaders
+# ---------------------------
+graphviz
+pypdf
+python-docx
+unstructured
+beautifulsoup4
+
+# ---------------------------
+# RAG Evaluation (optional but recommended)
+# ---------------------------
+ragas
+datasets
+
+# ---------------------------
+# Jupyter / Dev
+# ---------------------------
+jupyter
+ipykernel
+
+# ---------------------------
+# Optional APIs
+# ---------------------------
+openai
+tiktoken
+Flask 
+gTTS
+gradio
+pydantic
+ffmpeg
+faster_whisper
+streamlit 
